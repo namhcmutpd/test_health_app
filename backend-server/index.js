@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 // ==========================================
 // HEALTHGUARD BACKEND SERVER - FULL API
 // ==========================================
@@ -1218,16 +1217,10 @@ function getAlertMessage(type, hr) {
 }
 
 // ==========================================
-=======
->>>>>>> c08538c658e74fe0f7fd241044f26725746d2c06
 // KHỞI ĐỘNG SERVER
 // ==========================================
 const PORT = process.env.PORT || 3000;
 app.listen(PORT, () => {
-<<<<<<< HEAD
     console.log(`🚀 Server HealthGuard đang chạy tại http://localhost:${PORT}`);
     console.log(`📋 Endpoints: Auth, Profile, Metrics, Devices, Relatives, Health Tips, Alerts`);
-=======
-    console.log(`🚀 Server đã cất tiếng khóc chào đời tại http://localhost:${PORT}`);
->>>>>>> c08538c658e74fe0f7fd241044f26725746d2c06
 });
