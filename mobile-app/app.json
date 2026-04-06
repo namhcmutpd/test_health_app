@@ -1,6 +1,10 @@
 {
   "expo": {
+<<<<<<< HEAD
     "name": "HealthGuard",
+=======
+    "name": "mobile-app",
+>>>>>>> c08538c658e74fe0f7fd241044f26725746d2c06
     "slug": "mobile-app",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -9,6 +13,7 @@
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
     "ios": {
+<<<<<<< HEAD
       "supportsTablet": true,
       "infoPlist": {
         "NSBluetoothAlwaysUsageDescription": "Ứng dụng cần Bluetooth để kết nối thiết bị đeo và cập nhật dữ liệu sức khỏe theo thời gian thực.",
@@ -16,6 +21,9 @@
         "NSHealthShareUsageDescription": "Ứng dụng cần truy cập dữ liệu sức khỏe để hiển thị nhịp tim, bước chân và giấc ngủ.",
         "NSHealthUpdateUsageDescription": "Ứng dụng cần ghi dữ liệu sức khỏe từ thiết bị đeo."
       }
+=======
+      "supportsTablet": true
+>>>>>>> c08538c658e74fe0f7fd241044f26725746d2c06
     },
     "android": {
       "adaptiveIcon": {
@@ -25,6 +33,7 @@
         "monochromeImage": "./assets/images/android-icon-monochrome.png"
       },
       "edgeToEdgeEnabled": true,
+<<<<<<< HEAD
       "predictiveBackGestureEnabled": false,
       "permissions": [
         "android.permission.BLUETOOTH",
@@ -40,6 +49,9 @@
         "android.permission.health.READ_ACTIVE_CALORIES_BURNED"
       ],
       "package": "com.namhu147.mobileapp"
+=======
+      "predictiveBackGestureEnabled": false
+>>>>>>> c08538c658e74fe0f7fd241044f26725746d2c06
     },
     "web": {
       "output": "static",
@@ -48,6 +60,7 @@
     "plugins": [
       "expo-router",
       [
+<<<<<<< HEAD
         "react-native-ble-plx",
         {
           "isBackgroundEnabled": false,
@@ -68,6 +81,8 @@
         }
       ],
       [
+=======
+>>>>>>> c08538c658e74fe0f7fd241044f26725746d2c06
         "expo-splash-screen",
         {
           "image": "./assets/images/splash-icon.png",
@@ -83,12 +98,15 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
+<<<<<<< HEAD
     },
     "extra": {
       "router": {},
       "eas": {
         "projectId": "88e77407-7bb6-476d-a969-60c1b886e6cc"
       }
+=======
+>>>>>>> c08538c658e74fe0f7fd241044f26725746d2c06
     }
   }
 }

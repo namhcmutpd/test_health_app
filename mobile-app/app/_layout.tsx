@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 import React, { useEffect, useState } from 'react';
 import { ActivityIndicator, View, StyleSheet } from 'react-native';
 import { Stack } from 'expo-router';
@@ -48,3 +49,10 @@ const styles = StyleSheet.create({
     backgroundColor: Colors.neutral.background,
   },
 });
+=======
+import { Stack } from "expo-router";
+
+export default function RootLayout() {
+  return <Stack />;
+}
+>>>>>>> c08538c658e74fe0f7fd241044f26725746d2c06

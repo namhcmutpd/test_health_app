@@ -13,9 +13,12 @@
     "**/*.tsx",
     ".expo/types/**/*.ts",
     "expo-env.d.ts"
+<<<<<<< HEAD
   ],
   "exclude": [
     "node_modules",
     "app-example"
+=======
+>>>>>>> c08538c658e74fe0f7fd241044f26725746d2c06
   ]
 }
