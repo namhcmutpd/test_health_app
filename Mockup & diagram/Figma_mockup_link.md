@@ -1,0 +1,1 @@
+https://www.figma.com/proto/MAxk4BLP0mjWwiEcto2CV1/HealthGuard?node-id=1-7312&p=f&t=rPgq20dg1P4YMqzP-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1
