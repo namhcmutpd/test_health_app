@@ -4,20 +4,15 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-<<<<<<< HEAD
     "test": "echo \"Error: no test specified\" && exit 1",
     "start": "node index.js",
     "dev": "node --watch index.js"
-=======
-    "test": "echo \"Error: no test specified\" && exit 1"
->>>>>>> c08538c658e74fe0f7fd241044f26725746d2c06
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "commonjs",
   "dependencies": {
-<<<<<<< HEAD
     "@prisma/adapter-pg": "^7.6.0",
     "@prisma/client": "^7.5.0",
     "bcryptjs": "^2.4.3",
@@ -29,14 +24,6 @@
   },
   "devDependencies": {
     "@prisma/config": "^7.6.0",
-=======
-    "@prisma/client": "^7.5.0",
-    "cors": "^2.8.6",
-    "dotenv": "^17.3.1",
-    "express": "^5.2.1"
-  },
-  "devDependencies": {
->>>>>>> c08538c658e74fe0f7fd241044f26725746d2c06
     "@types/node": "^25.5.0",
     "prisma": "^7.5.0"
   }
